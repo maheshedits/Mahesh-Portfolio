@@ -34,3 +34,63 @@
 .skill-bar span.animated{
   width:var(--skill);
 }
+
+
+/* =========================================================
+   MAHESH CUTS — MINIMAL MONOCHROME THEME
+   Palette: #090909 / #1D1D1D / #FFFFFF / #BDBDBD / #666666
+   ========================================================= */
+:root {
+  --mc-bg: #090909;
+  --mc-surface: #1D1D1D;
+  --mc-accent: #FFFFFF;
+  --mc-text: #FFFFFF;
+  --mc-secondary: #BDBDBD;
+  --mc-muted: #666666;
+  --mc-border: #303030;
+}
+body { background: var(--mc-bg); color: var(--mc-text); }
+.nav { background: rgba(9,9,9,.78); border-bottom-color: rgba(255,255,255,.10); }
+.logo span, .nav-cta span, .project-meta>span, .text-link span,
+.contact-card a, .hero h1 em, .section-head h2 em, .contact-head h2 em,
+.about-lead span { color: var(--mc-accent); }
+.nav nav a, .nav-cta { color: var(--mc-secondary); }
+.nav nav a:hover, .nav-cta:hover { color: var(--mc-accent); }
+.nav-cta, .button.ghost { border-color: var(--mc-border); }
+.dot { background: var(--mc-accent); box-shadow: none; }
+.cursor-glow { background: radial-gradient(circle, rgba(255,255,255,.045), transparent 65%); }
+.eyebrow, .frame-top, .media-label, .project-number { color: var(--mc-muted); }
+.hero-text, .section-intro, .about-copy>p:not(.about-lead),
+.contact-head>p { color: var(--mc-secondary); }
+.button.primary, .submit-button { background: var(--mc-accent); color: var(--mc-bg); }
+.button.ghost { color: var(--mc-text); }
+.button.ghost:hover { background: var(--mc-surface); }
+.timeline i:first-child { background: var(--mc-accent); }
+.scroll span { color: var(--mc-accent); }
+.filter { border-color: var(--mc-border); color: var(--mc-secondary); }
+.filter.active, .filter:hover { background: var(--mc-accent); color: var(--mc-bg); border-color: var(--mc-accent); }
+.project-media { border-color: var(--mc-border); }
+.video-play { color: var(--mc-accent); }
+.about, .contact { background: #101010; }
+.portrait-image { background: var(--mc-surface); border-color: var(--mc-border); }
+.tool-card { background: linear-gradient(145deg, #1D1D1D, #111111); border-color: var(--mc-border); }
+.tool-card:before { background: rgba(255,255,255,.035); }
+.tool-card:hover { border-color: #666666; }
+.tool-icon { color: var(--mc-accent); border-color: #555555; }
+.skill-percent { color: var(--mc-accent); }
+.skill-bar { background: #333333; }
+.skill-bar span { background: var(--mc-accent); box-shadow: none; }
+.experience-card, .contact-card { background: #111111; border-color: var(--mc-border); }
+.experience-head, .experience-item { border-color: #303030; }
+.availability-card { border-color: var(--mc-border); }
+.contact-form input, .contact-form select, .contact-form textarea {
+  background: #111111; border-color: var(--mc-border); color: var(--mc-text);
+}
+.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus {
+  border-color: var(--mc-accent); box-shadow: 0 0 0 3px rgba(255,255,255,.06);
+}
+.submit-button:hover { box-shadow: 0 12px 35px rgba(255,255,255,.10); }
+.contact-card a { color: var(--mc-text); }
+.contact-note { border-left-color: var(--mc-accent); color: var(--mc-secondary); }
+footer { border-top-color: #303030; }
+footer a { color: var(--mc-secondary); }
