@@ -94,3 +94,69 @@ body { background: var(--mc-bg); color: var(--mc-text); }
 .contact-note { border-left-color: var(--mc-accent); color: var(--mc-secondary); }
 footer { border-top-color: #303030; }
 footer a { color: var(--mc-secondary); }
+
+
+/* =========================================================
+   MAHESH CUTS — WARM EDITORIAL VARIANT
+   Palette: espresso / warm charcoal / ivory / sand / terracotta
+   ========================================================= */
+:root {
+  --we-bg: #171411;
+  --we-surface: #26211C;
+  --we-accent: #C98262;
+  --we-text: #F2E9DC;
+  --we-secondary: #C0B3A3;
+  --we-muted: #8D8174;
+  --we-border: #40372F;
+}
+body { background: var(--we-bg); color: var(--we-text); }
+.nav { background: rgba(23,20,17,.84); border-bottom-color: rgba(242,233,220,.12); }
+.logo, .logo span { color: var(--we-text); }
+.nav nav a, .nav-cta { color: var(--we-secondary); }
+.nav nav a:hover, .nav-cta:hover { color: var(--we-text); }
+.nav-cta, .button.ghost { border-color: var(--we-border); }
+.nav-cta span, .project-meta>span, .text-link span, .contact-card a,
+.hero h1 em, .section-head h2 em, .contact-head h2 em,
+.about-lead span { color: var(--we-accent); }
+.dot { background: var(--we-accent); box-shadow: 0 0 12px rgba(201,130,98,.22); }
+.cursor-glow { background: radial-gradient(circle, rgba(201,130,98,.075), transparent 65%); }
+.eyebrow, .frame-top, .media-label, .project-number { color: var(--we-muted); }
+.hero-text, .section-intro, .about-copy>p:not(.about-lead),
+.contact-head>p { color: var(--we-secondary); }
+.button.primary, .submit-button { background: var(--we-accent); color: #171411; }
+.button.ghost { color: var(--we-text); }
+.button.ghost:hover { background: var(--we-surface); }
+.timeline { background: #493F35; }
+.timeline i:first-child { background: var(--we-accent); }
+.scroll { color: var(--we-muted); }
+.scroll span { color: var(--we-accent); }
+.filter { border-color: var(--we-border); color: var(--we-secondary); }
+.filter.active, .filter:hover { background: var(--we-accent); color: #171411; border-color: var(--we-accent); }
+.project-media { border-color: var(--we-border); }
+.video-play { color: var(--we-text); border-color: rgba(242,233,220,.65); }
+.about, .contact { background: #1D1915; }
+.portrait-image { background: var(--we-surface); border-color: var(--we-border); }
+.portrait-image img { filter: saturate(.82) sepia(.08); }
+.tool-card { background: linear-gradient(145deg, #2B251F, #201B17); border-color: var(--we-border); }
+.tool-card:before { background: rgba(201,130,98,.07); }
+.tool-card:hover { border-color: #80614F; }
+.tool-icon { color: var(--we-accent); border-color: #655044; }
+.skill-percent { color: var(--we-accent); }
+.skill-bar { background: #40372F; }
+.skill-bar span { background: var(--we-accent); box-shadow: 0 0 9px rgba(201,130,98,.18); }
+.experience-card, .contact-card { background: #211C17; border-color: var(--we-border); }
+.experience-head, .experience-item { border-color: #40372F; }
+.availability-card { border-color: var(--we-border); }
+.contact-form input, .contact-form select, .contact-form textarea {
+  background: #211C17; border-color: var(--we-border); color: var(--we-text);
+}
+.contact-form input::placeholder, .contact-form textarea::placeholder { color: #887C70; }
+.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus {
+  border-color: var(--we-accent); box-shadow: 0 0 0 3px rgba(201,130,98,.09);
+}
+.submit-button:hover { box-shadow: 0 12px 35px rgba(201,130,98,.14); }
+.contact-card a { color: var(--we-text); }
+.contact-note { border-left-color: var(--we-accent); color: var(--we-secondary); }
+footer { border-top-color: var(--we-border); color: var(--we-muted); }
+footer a { color: var(--we-secondary); }
+.video-modal-backdrop { background: rgba(15,12,10,.91); }
